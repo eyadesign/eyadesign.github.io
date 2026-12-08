@@ -1,14 +1,14 @@
 {
-  "slug": "pex",
+  "slug": "stock-exchange",
   "order": 3,
   "featured": true,
-  "title": "Palestine Exchange",
-  "tagline": "Stock Exchange Platform Redesign",
+  "title": "Stock Exchange Platform",
+  "tagline": "Trading & market data platform redesign",
   "category": "Fintech",
   "platform": "Desktop & Mobile Web",
-  "client": "Palestine Exchange",
-  "summary": "The official Palestine stock exchange platform, giving users comprehensive stock tracking, legal insights and in-depth Palestinian market information, redesigned for usability and visual clarity.",
-  "cover": "/work/pex/cover.webp",
+  "client": "National stock exchange (NDA)",
+  "summary": "The official platform of a national stock exchange, giving investors stock tracking, regulatory information and in-depth market data, redesigned for usability and visual clarity.",
+  "cover": "/work/stock-exchange/cover.webp",
   "blocks": [
     {
       "title": "Goals",
@@ -16,40 +16,38 @@
         "Align with the business on all needs.",
         "Identify usability issues and possible information architecture enhancements.",
         "Design a more usable, useful and visually appealing platform."
-      ],
-      "images": [
-        "/work/pex/01.webp"
       ]
     },
     {
       "title": "01 — Competitive Analysis",
       "body": "A thorough competitive analysis identified industry-leading standards in information architecture, navigation and visual data representation.",
       "images": [
-        "/work/pex/02.webp"
+        "/work/stock-exchange/01.webp"
       ]
     },
     {
       "title": "02 — Medium Fidelity Wireframes",
       "body": "Medium fidelity wireframes established the right information architecture, intuitive navigation and effective visual data representation before any visual design.",
       "images": [
-        "/work/pex/03.webp"
+        "/work/stock-exchange/02.webp"
       ]
     },
     {
       "title": "03 — Designing a Better Experience",
       "body": "The wireframes were transformed into high fidelity designs that blend aesthetics with stronger functionality, elevating the trading experience.",
       "images": [
-        "/work/pex/04.webp"
+        "/work/stock-exchange/03.webp"
       ]
     },
     {
       "title": "Before & After",
       "images": [
-        "/work/pex/05.webp",
-        "/work/pex/06.webp",
-        "/work/pex/07.webp"
+        "/work/stock-exchange/04.webp",
+        "/work/stock-exchange/05.webp",
+        "/work/stock-exchange/06.webp"
       ]
     }
   ],
+  "note": "This project is under NDA. The client's name and real screens are replaced with representative mockups.",
   "clientLabel": "Client"
 }
