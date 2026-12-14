@@ -582,7 +582,7 @@ export function UXGateStory({ project }: { project: Project }) {
               {[
                 ["Role", "End-to-end product lead"],
                 ["Platform", "Web app · Arabic & English"],
-                ["Status", "Launching soon"],
+                ["Status", "Live at uxgate.org"],
               ].map(([k, v]) => (
                 <div key={k}>
                   <dt className="t-small text-white/50">{k}</dt>
@@ -826,33 +826,33 @@ export function UXGateStory({ project }: { project: Project }) {
               className="pointer-events-none absolute -bottom-6 right-6 w-[150px] opacity-90 max-[700px]:hidden"
             />
             <p className="text-[clamp(34px,4.6vw,64px)] font-semibold leading-none tracking-[-0.03em]">
-              Want to try it?
+              UXGate is live.
             </p>
             <p className="t-lead mt-4 max-w-[460px] font-normal text-white/80">
-              UXGate is launching soon. A full working version is available for testing on request.
+              Try a lesson and see the practice-first approach for yourself.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                href="/#contact"
+              <a
+                href="https://uxgate.org"
+                target="_blank"
+                rel="noreferrer"
                 className="group inline-flex items-center gap-2 rounded-full bg-white py-2.5 pl-5 pr-2.5 text-[16px] font-semibold"
                 style={{ color: C.navy }}
               >
-                Request access
+                Try UXGate
                 <span
                   className="flex h-8 w-8 items-center justify-center rounded-full text-white transition-transform duration-500 group-hover:rotate-45"
                   style={{ background: C.navy }}
                 >
                   <ArrowUpRight className="h-4 w-4" />
                 </span>
-              </Link>
-              <a
-                href="https://uxgate.org"
-                target="_blank"
-                rel="noreferrer"
+              </a>
+              <Link
+                href="/#contact"
                 className="inline-flex items-center rounded-full border-2 border-white/40 px-5 py-2.5 text-[16px] font-semibold transition-colors hover:border-white"
               >
-                uxgate.org ↗
-              </a>
+                Talk to me about it
+              </Link>
             </div>
           </div>
         </Rise>
